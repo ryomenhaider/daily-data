@@ -1,0 +1,12 @@
+{
+  "run_id": "2026-12-12-02-02-27",
+  "timestamp": "2026-12-12T02:02:27.392459+00:00",
+  "date": "2026-12-12",
+  "status": "success",
+  "sources": [
+    "coinpaprika",
+    "frankfurter",
+    "open-meteo",
+    "world-bank"
+  ]
+}
