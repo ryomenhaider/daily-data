@@ -1,0 +1,57 @@
+{
+  "source": "open-meteo",
+  "locations": {
+    "lahore": {
+      "latitude": 31.5204,
+      "longitude": 74.3587,
+      "current": {
+        "time": "2026-12-12T17:30",
+        "interval": 900,
+        "temperature_2m": 12.1,
+        "relative_humidity_2m": 88,
+        "apparent_temperature": 11.2,
+        "precipitation": 0.0,
+        "wind_speed_10m": 6.8
+      }
+    },
+    "islamabad": {
+      "latitude": 33.6844,
+      "longitude": 73.0479,
+      "current": {
+        "time": "2026-12-12T17:30",
+        "interval": 900,
+        "temperature_2m": 9.3,
+        "relative_humidity_2m": 77,
+        "apparent_temperature": 7.1,
+        "precipitation": 0.0,
+        "wind_speed_10m": 7.8
+      }
+    },
+    "karachi": {
+      "latitude": 24.8607,
+      "longitude": 67.0011,
+      "current": {
+        "time": "2026-12-12T17:30",
+        "interval": 900,
+        "temperature_2m": 21.8,
+        "relative_humidity_2m": 62,
+        "apparent_temperature": 22.2,
+        "precipitation": 0.0,
+        "wind_speed_10m": 6.1
+      }
+    },
+    "new_york": {
+      "latitude": 40.7128,
+      "longitude": -74.006,
+      "current": {
+        "time": "2026-12-12T17:30",
+        "interval": 900,
+        "temperature_2m": 8.5,
+        "relative_humidity_2m": 36,
+        "apparent_temperature": 3.9,
+        "precipitation": 0.0,
+        "wind_speed_10m": 12.0
+      }
+    }
+  }
+}
