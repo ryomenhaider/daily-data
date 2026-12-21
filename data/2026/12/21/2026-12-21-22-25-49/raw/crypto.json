@@ -1,0 +1,115 @@
+{
+  "source": "coinpaprika",
+  "coins": {
+    "btc-bitcoin": {
+      "id": "btc-bitcoin",
+      "name": "Bitcoin",
+      "symbol": "BTC",
+      "rank": 1,
+      "price_usd": 44945.12673091165,
+      "market_cap_usd": 904493303877,
+      "volume_24h_usd": 11822095781.492355,
+      "change_24h_pct": -2.930000066757202,
+      "change_7d_pct": -1.399999976158142
+    },
+    "eth-ethereum": {
+      "id": "eth-ethereum",
+      "name": "Ethereum",
+      "symbol": "ETH",
+      "rank": 2,
+      "price_usd": 1481.8028307920251,
+      "market_cap_usd": 181259022584,
+      "volume_24h_usd": 4931830916.2514515,
+      "change_24h_pct": -3.509999990463257,
+      "change_7d_pct": 7.139999866485596
+    },
+    "bnb-binance-coin": {
+      "id": "bnb-binance-coin",
+      "name": "BNB",
+      "symbol": "BNB",
+      "rank": 5,
+      "price_usd": 440.2248011102189,
+      "market_cap_usd": 57893131569,
+      "volume_24h_usd": 229435975.23813453,
+      "change_24h_pct": -2.1500000953674316,
+      "change_7d_pct": 1.2200000286102295
+    },
+    "xrp-xrp": {
+      "id": "xrp-xrp",
+      "name": "XRP",
+      "symbol": "XRP",
+      "rank": 6,
+      "price_usd": 0.7534541206992961,
+      "market_cap_usd": 48030149561,
+      "volume_24h_usd": 865488718.0900445,
+      "change_24h_pct": -3.009999990463257,
+      "change_7d_pct": 1.0299999713897705
+    },
+    "sol-solana": {
+      "id": "sol-solana",
+      "name": "Solana",
+      "symbol": "SOL",
+      "rank": 7,
+      "price_usd": 57.756214234736255,
+      "market_cap_usd": 34420866285,
+      "volume_24h_usd": 1233839727.9403982,
+      "change_24h_pct": -2.549999952316284,
+      "change_7d_pct": 4
+    },
+    "doge-dogecoin": {
+      "id": "doge-dogecoin",
+      "name": "Dogecoin",
+      "symbol": "DOGE",
+      "rank": 14,
+      "price_usd": 0.0476866576778515,
+      "market_cap_usd": 7498970734,
+      "volume_24h_usd": 296812491.32214826,
+      "change_24h_pct": -2.0799999237060547,
+      "change_7d_pct": 4.590000152587891
+    },
+    "link-chainlink": {
+      "id": "link-chainlink",
+      "name": "Chainlink",
+      "symbol": "LINK",
+      "rank": 17,
+      "price_usd": 7.675574061463449,
+      "market_cap_usd": 5972363946,
+      "volume_24h_usd": 103248613.2265672,
+      "change_24h_pct": -2.140000104904175,
+      "change_7d_pct": 11.65999984741211
+    },
+    "ada-cardano": {
+      "id": "ada-cardano",
+      "name": "Cardano",
+      "symbol": "ADA",
+      "rank": 22,
+      "price_usd": 0.12558775057569085,
+      "market_cap_usd": 4906338855,
+      "volume_24h_usd": 135473008.99386582,
+      "change_24h_pct": -5.130000114440918,
+      "change_7d_pct": 6.710000038146973
+    },
+    "avax-avalanche": {
+      "id": "avax-avalanche",
+      "name": "Avalanche",
+      "symbol": "AVAX",
+      "rank": 37,
+      "price_usd": 5.7455079783475895,
+      "market_cap_usd": 2568510599,
+      "volume_24h_usd": 60717659.7723997,
+      "change_24h_pct": -3.75,
+      "change_7d_pct": 3.6600000858306885
+    },
+    "dot-polkadot": {
+      "id": "dot-polkadot",
+      "name": "Polkadot",
+      "symbol": "DOT",
+      "rank": 65,
+      "price_usd": 0.5535441132506153,
+      "market_cap_usd": 950875923,
+      "volume_24h_usd": 31036609.82821638,
+      "change_24h_pct": -4.420000076293945,
+      "change_7d_pct": 3.0999999046325684
+    }
+  }
+}
