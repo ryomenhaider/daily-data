@@ -1,0 +1,26 @@
+{
+  "run_id": "2026-12-21-09-59-06",
+  "timestamp": "2026-12-21T09:59:06.281241+00:00",
+  "crypto": {
+    "asset_count": 10,
+    "total_market_cap_usd": 1259454090537.0,
+    "total_volume_24h_usd": 18057920971.312958,
+    "mean_change_24h_pct": -2.908999967575073,
+    "best_24h_asset": "BNB",
+    "best_24h_change_pct": -1.6299999952316284,
+    "worst_24h_asset": "DOT",
+    "worst_24h_change_pct": -5.239999771118164
+  },
+  "forex": {
+    "currency_count": 9,
+    "mean_usd_rate": 35.278263333333335,
+    "min_usd_rate": 0.78146,
+    "max_usd_rate": 161.5
+  },
+  "weather": {
+    "location_count": 4,
+    "mean_temperature_c": NaN,
+    "min_temperature_c": NaN,
+    "max_temperature_c": NaN
+  }
+}
