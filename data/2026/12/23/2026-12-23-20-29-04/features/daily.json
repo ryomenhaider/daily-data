@@ -1,0 +1,26 @@
+{
+  "run_id": "2026-12-23-20-29-04",
+  "timestamp": "2026-12-23T20:29:04.968908+00:00",
+  "crypto": {
+    "asset_count": 10,
+    "total_market_cap_usd": 1300648898775.0,
+    "total_volume_24h_usd": 28645440485.650715,
+    "mean_change_24h_pct": -1.273999986052513,
+    "best_24h_asset": "AVAX",
+    "best_24h_change_pct": -0.2199999988079071,
+    "worst_24h_asset": "DOGE",
+    "worst_24h_change_pct": -3.119999885559082
+  },
+  "forex": {
+    "currency_count": 9,
+    "mean_usd_rate": 35.37107111111111,
+    "min_usd_rate": 0.78357,
+    "max_usd_rate": 161.76
+  },
+  "weather": {
+    "location_count": 4,
+    "mean_temperature_c": NaN,
+    "min_temperature_c": NaN,
+    "max_temperature_c": NaN
+  }
+}
